@@ -55,3 +55,9 @@ Hands-on experience in data cleaning & preprocessing
 Strong understanding of EDA techniques
 Data visualization skills
 Ability to derive actionable insights from data
+
+💡 Future Enhancements
+Build interactive dashboard using Power BI
+Add machine learning model for rating prediction
+Real-time data integration
+Deployment as a web dashboard
