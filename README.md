@@ -15,3 +15,14 @@ Python (Pandas, NumPy)
 Data Visualization (Matplotlib / Seaborn)
 Power BI / Tableau (Dashboard – optional)
 Excel / CSV Dataset
+
+📂 Dataset Description
+The dataset includes:
+Restaurant Name
+Location
+Cuisines
+Average Cost for Two
+Ratings
+Votes
+Online Delivery Availability
+
