@@ -9,3 +9,9 @@ Analyze restaurant data to identify trends and patterns
 Understand customer preferences based on ratings and cuisines
 Evaluate pricing strategies across locations
 Provide insights for better business decisions
+
+🛠️ Tech Stack
+Python (Pandas, NumPy)
+Data Visualization (Matplotlib / Seaborn)
+Power BI / Tableau (Dashboard – optional)
+Excel / CSV Dataset
