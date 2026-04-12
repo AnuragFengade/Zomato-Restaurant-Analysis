@@ -26,3 +26,21 @@ Ratings
 Votes
 Online Delivery Availability
 
+📊 Key Analysis Performed
+🔹 Data Cleaning
+Handled missing values
+Removed duplicates
+Standardized formats
+
+🔹 Exploratory Data Analysis (EDA)
+Distribution of restaurant ratings
+Popular cuisines analysis
+Cost vs rating relationship
+City-wise restaurant distribution
+
+🔹 Insights Generated
+Top-rated restaurants and cuisines
+Price range vs customer ratings
+Locations with highest restaurant density
+Impact of online delivery on ratings
+
