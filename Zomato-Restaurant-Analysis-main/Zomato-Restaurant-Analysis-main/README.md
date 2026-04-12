@@ -95,4 +95,4 @@ D:.
 
 ---
 
-> Crafted with 📊 by Faisal Khan.
+> Crafted with 📊 by  Anurag Ganesh Fengade .
