@@ -3,3 +3,9 @@
 📌 Project Overview
 The Zomato Restaurant Analysis Project is a data analytics project focused on exploring and analyzing restaurant data to uncover meaningful insights about customer preferences, pricing, ratings, and location-based trends.
 The goal of this project is to help businesses and stakeholders make data-driven decisions by understanding market patterns and customer behavior.
+
+🚀 Objectives
+Analyze restaurant data to identify trends and patterns
+Understand customer preferences based on ratings and cuisines
+Evaluate pricing strategies across locations
+Provide insights for better business decisions
