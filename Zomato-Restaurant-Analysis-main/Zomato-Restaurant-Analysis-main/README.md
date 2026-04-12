@@ -84,14 +84,7 @@ D:.
 ---
 
 ## 👨‍💻 Developer
-
-**Faisal Khan**
-
-- 🌐 [Portfolio](https://khanfaisal.netlify.app)
-- 💻 [GitHub](https://github.com/khanfaisal79960)
-- 🔗 [LinkedIn](https://www.linkedin.com/in/khanfaisal79960)
-- ✍️ [Medium](https://medium.com/@khanfaisal79960)
-- 📷 [Instagram](https://instagram.com/mr._perfect_1004)
+**Anurag Ganesh Fengade**
 
 ---
 
