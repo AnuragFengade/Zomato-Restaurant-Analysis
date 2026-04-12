@@ -44,3 +44,9 @@ Price range vs customer ratings
 Locations with highest restaurant density
 Impact of online delivery on ratings
 
+📈 Visualizations
+Bar Charts (Top cuisines, cities)
+Pie Charts (Online delivery availability)
+Scatter Plots (Cost vs Ratings)
+Heatmaps (Correlation analysis)
+
