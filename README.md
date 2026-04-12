@@ -61,3 +61,11 @@ Build interactive dashboard using Power BI
 Add machine learning model for rating prediction
 Real-time data integration
 Deployment as a web dashboard
+
+👨‍💻 Author
+Anurag Ganesh Fengade
+Java Full Stack Developer | Data Analyst
+Passionate about data-driven solutions
+
+⭐ Conclusion
+This project demonstrates the power of data analytics in understanding customer behavior and improving business strategies in the restaurant industry.
