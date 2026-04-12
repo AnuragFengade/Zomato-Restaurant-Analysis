@@ -50,3 +50,8 @@ Pie Charts (Online delivery availability)
 Scatter Plots (Cost vs Ratings)
 Heatmaps (Correlation analysis)
 
+🎯 Learning Outcomes
+Hands-on experience in data cleaning & preprocessing
+Strong understanding of EDA techniques
+Data visualization skills
+Ability to derive actionable insights from data
