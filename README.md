@@ -66,6 +66,9 @@ Deployment as a web dashboard
 Anurag Ganesh Fengade
 Java Full Stack Developer | Data Analyst
 Passionate about data-driven solutions
+- 💻 [GitHub]( https://github.com/AnuragFengade)
+- 🔗 [LinkedIn]( https://www.linkedin.com/in/anurag-fengade-910620255/)
 
 ⭐ Conclusion
+
 This project demonstrates the power of data analytics in understanding customer behavior and improving business strategies in the restaurant industry.
